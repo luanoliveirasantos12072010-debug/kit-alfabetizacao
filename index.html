@@ -189,13 +189,13 @@
   footer .links a{color:var(--cinza)}
 
   /* whatsapp lado esquerdo */
-  .cta-brilho{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:4px;max-width:460px;margin:24px auto 0;padding:14px 18px;border-radius:99px;text-decoration:none;text-align:center;color:#fff;background:linear-gradient(135deg,#5fe08a 0%,#3fcf6e 50%,#2bb85a 100%);border:2px solid rgba(255,255,255,.55);box-shadow:0 6px 0 #239a4a,0 14px 30px rgba(31,178,74,.45),inset 0 2px 0 rgba(255,255,255,.35);animation:cta-pulsa 2.2s ease-in-out infinite;transition:transform .15s}
-  .cta-brilho:active{transform:translateY(4px);box-shadow:0 2px 0 #239a4a,0 8px 18px rgba(31,178,74,.4)}
+  .cta-brilho{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:4px;width:84%;max-width:300px;margin:24px auto 0;padding:19px 14px;border-radius:99px;text-decoration:none;text-align:center;color:#fff;background:linear-gradient(135deg,#46cf74 0%,#2fba5c 50%,#21a24c 100%);border:2px solid rgba(255,255,255,.55);box-shadow:0 6px 0 #1a8a40,0 14px 30px rgba(31,178,74,.45),inset 0 2px 0 rgba(255,255,255,.35);animation:cta-pulsa 2.2s ease-in-out infinite;transition:transform .15s}
+  .cta-brilho:active{transform:translateY(4px);box-shadow:0 2px 0 #1a8a40,0 8px 18px rgba(31,178,74,.4)}
   .cta-brilho::after{content:"";position:absolute;top:-20%;left:-60%;width:40%;height:140%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg);animation:cta-brilha 2.8s ease-in-out infinite}
-  .cta-t{font-family:'Fredoka',system-ui,sans-serif;font-weight:700;font-size:19px;line-height:1.15;white-space:nowrap;text-transform:uppercase;letter-spacing:.3px;text-shadow:0 2px 0 rgba(0,0,0,.18)}
+  .cta-t{font-family:'Fredoka',system-ui,sans-serif;font-weight:700;font-size:17px;line-height:1.15;white-space:nowrap;text-transform:uppercase;letter-spacing:.3px;text-shadow:0 2px 0 rgba(0,0,0,.18)}
   .cta-s{font-family:'Nunito',system-ui,sans-serif;font-weight:800;font-size:14px;background:rgba(255,255,255,.2);padding:4px 12px;border-radius:99px}
   @keyframes cta-brilha{0%{left:-60%}55%,100%{left:130%}}
-  @keyframes cta-pulsa{0%,100%{box-shadow:0 6px 0 #239a4a,0 14px 30px rgba(31,178,74,.45),inset 0 2px 0 rgba(255,255,255,.35)}50%{box-shadow:0 6px 0 #239a4a,0 14px 40px rgba(52,208,88,.75),inset 0 2px 0 rgba(255,255,255,.35)}}
+  @keyframes cta-pulsa{0%,100%{box-shadow:0 6px 0 #1a8a40,0 14px 30px rgba(31,178,74,.45),inset 0 2px 0 rgba(255,255,255,.35)}50%{box-shadow:0 6px 0 #1a8a40,0 14px 40px rgba(52,208,88,.75),inset 0 2px 0 rgba(255,255,255,.35)}}
   @media (prefers-reduced-motion:reduce){.cta-brilho,.cta-brilho::after{animation:none}}
   .whats{position:fixed;left:16px;bottom:16px;width:58px;height:58px;border-radius:50%;background:#25d366;display:none;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:50}
   .whats svg{width:32px;height:32px;fill:#fff}
