@@ -189,11 +189,6 @@
   footer .links a{color:var(--cinza)}
 
   /* whatsapp lado esquerdo */
-  .fixo{position:fixed;left:50%;bottom:0;transform:translate(-50%,110%);width:100%;max-width:480px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);box-shadow:0 -6px 20px rgba(0,0,0,.12);z-index:60;transition:transform .3s}
-  .fixo.on{transform:translate(-50%,0)}
-  .fixo a{white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:8px;margin:0;padding:14px 16px;font-size:17px;box-shadow:0 4px 0 var(--verde-escuro)}
-  .fixo a small{font-family:'Nunito',system-ui,sans-serif;font-weight:800;font-size:14px;text-transform:none;opacity:.95}
-  body.tem-fixo .whats{bottom:92px}
   .whats{position:fixed;left:16px;bottom:16px;width:58px;height:58px;border-radius:50%;background:#25d366;display:none;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:50}
   .whats svg{width:32px;height:32px;fill:#fff}
 
@@ -458,7 +453,6 @@
   <div class="links"><a href="#">Política de Privacidade</a><a href="#">Termos de Uso</a></div>
 </footer>
 
-<div class="fixo" id="fixo"><a href="#ofertas" class="btn verde">Quero os 500 textinhos</a></div>
 <a class="whats" id="whats" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
   <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.9 1.5 5.9 1.5 7 0 12.7-5.6 12.7-12.6C28.7 8.6 23 3 16 3zm0 23.2c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.6-1.5-3.5-1.5-5.4 0-5.8 4.8-10.5 10.6-10.5s10.6 4.7 10.6 10.5S21.8 26.2 16 26.2zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0c-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
 </a>
@@ -502,17 +496,6 @@
     [].forEach.call(dpp.children,function(p,i){p.classList.toggle('on',i===best);});
   }
   dp.addEventListener('scroll', depoMarcar); window.addEventListener('load', depoMarcar); depoMarcar();
-  // botão fixo no celular: aparece depois do topo e some na área dos pacotes
-  (function(){
-    var f=document.getElementById('fixo'), hero=document.querySelector('.hero-img'), of=document.getElementById('ofertas');
-    function upd(){
-      var passou = hero.getBoundingClientRect().bottom < 0;
-      var r = of.getBoundingClientRect(), naOferta = r.top < innerHeight && r.bottom > 0;
-      var on = passou && !naOferta;
-      f.classList.toggle('on', on); document.body.classList.toggle('tem-fixo', on);
-    }
-    addEventListener('scroll', upd, {passive:true}); upd();
-  })();
 </script>
 </body>
 </html>
