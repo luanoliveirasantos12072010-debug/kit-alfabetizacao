@@ -7,7 +7,10 @@
 <meta name="description" content="500 textinhos de leitura em PDF, do mais fácil ao mais difícil, para crianças de 4 a 8 anos aprenderem a ler com 10 minutinhos por dia.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/mockup-hero.webp" fetchpriority="high">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap"></noscript>
 <style>
   :root{
     --azul:#1a6fd1; --azul-claro:#e3efff;
@@ -35,6 +38,7 @@
   .destaque-laranja{color:var(--laranja)}
 
   /* espaço de imagem: aparece a etiqueta enquanto a foto não for colocada */
+  img{height:auto}
   .ph{position:relative;border-radius:16px;overflow:hidden;background:#fff}
   .ph.vazio{background:repeating-linear-gradient(45deg,#f6efe8,#f6efe8 12px,#fbf6f1 12px,#fbf6f1 24px);border:2px dashed #d9c7b6;min-height:var(--h,220px);display:flex;align-items:center;justify-content:center;padding:16px}
   .ph.vazio::after{content:attr(data-label);font-weight:800;color:#a08770;font-size:14px;text-align:center}
@@ -99,14 +103,14 @@
   .bonus .preco{font-size:15px;font-weight:800}
   .bonus .preco s{color:var(--azul);font-weight:700}
   .bonus .preco b{color:var(--verde);font-weight:700}
-  .total{background:#fff;border-radius:24px;padding:20px;text-align:center;margin-top:22px;border:2px dashed #f7d36b;font-family:Fredoka;font-weight:600;font-size:18px}
+  .total{background:#fff;border-radius:24px;padding:20px;text-align:center;margin-top:22px;border:2px dashed #f7d36b;font-family:'Fredoka',system-ui,sans-serif;font-weight:600;font-size:18px}
   .total s{color:var(--cinza)}
-  .total .gratis{font-family:'Fredoka';font-size:22px;color:var(--azul)}
+  .total .gratis{font-family:'Fredoka',system-ui,sans-serif;font-size:22px;color:var(--azul)}
 
   /* benefícios */
   .ben{background:linear-gradient(#fff6ee,#fff)}
   .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
-  .b{background:#fff;border-radius:22px;padding:22px 8px;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.05);font-family:Fredoka;font-weight:600;font-size:16px}
+  .b{background:#fff;border-radius:22px;padding:22px 8px;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.05);font-family:'Fredoka',system-ui,sans-serif;font-weight:600;font-size:16px}
   .b .ic{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 12px;color:#222}
 
   /* passos */
@@ -121,7 +125,7 @@
 
   /* depoimentos */
   .depo-sec{background:var(--creme)}
-  .arraste{font-family:Fredoka;font-weight:500;font-size:18px;color:var(--azul);margin-top:26px}
+  .arraste{font-family:'Fredoka',system-ui,sans-serif;font-weight:500;font-size:18px;color:var(--azul);margin-top:26px}
   .depos{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 18% 16px;margin:10px -18px 0;scrollbar-width:none}
   .depos::-webkit-scrollbar{display:none}
   .depos .ph{flex:0 0 100%;max-width:300px;scroll-snap-align:center;border:4px solid #fff;border-radius:28px;box-shadow:0 8px 22px rgba(0,0,0,.1);--h:460px}
@@ -145,7 +149,7 @@
   .nao li{list-style:none;color:#8f8f9c;text-decoration:line-through;font-size:16px;padding:5px 0;display:flex;align-items:center;gap:10px}
   .nao li::before{content:"";flex:none;width:18px;height:18px;background:linear-gradient(45deg,transparent 40%,#a99be0 40%,#a99be0 60%,transparent 60%),linear-gradient(-45deg,transparent 40%,#a99be0 40%,#a99be0 60%,transparent 60%);border-radius:2px}
   .de{color:var(--cinza);text-decoration:line-through;font-size:16px}
-  .preco-g{font-family:'Fredoka';font-weight:700;font-size:54px;line-height:1.1}
+  .preco-g{font-family:'Fredoka',system-ui,sans-serif;font-weight:700;font-size:54px;line-height:1.1}
   .preco-g.azul{color:var(--azul)}.preco-g.verde{color:var(--verde)}
   .pag{font-size:15px;color:#444;margin-top:8px}
   .atencao{color:#d00;font-weight:800;margin-top:18px;font-size:15px}
@@ -153,14 +157,14 @@
 
   /* garantia */
   .selo-g{width:150px;height:150px;margin:0 auto 22px;border-radius:50%;background:radial-gradient(circle,#1b2340 58%,#d9a520 59%,#f7d26a 70%,#c58b12 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#f7d26a;box-shadow:0 10px 30px rgba(197,139,18,.35)}
-  .selo-g .num{font-family:'Fredoka';font-weight:700;font-size:52px;line-height:1}
-  .selo-g .dias{font-family:'Fredoka';font-weight:700;font-size:18px;letter-spacing:.1em}
+  .selo-g .num{font-family:'Fredoka',system-ui,sans-serif;font-weight:700;font-size:52px;line-height:1}
+  .selo-g .dias{font-family:'Fredoka',system-ui,sans-serif;font-weight:700;font-size:18px;letter-spacing:.1em}
   .selo-g .gar{font-size:10px;font-weight:800;letter-spacing:.2em}
 
   /* faq */
   .faq{background:var(--creme)}
   details{background:#fff;border-radius:16px;margin-top:12px;box-shadow:0 4px 14px rgba(0,0,0,.05)}
-  summary{list-style:none;cursor:pointer;padding:18px 22px;font-family:'Fredoka';font-weight:600;font-size:17px;display:flex;justify-content:space-between;align-items:center}
+  summary{list-style:none;cursor:pointer;padding:18px 22px;font-family:'Fredoka',system-ui,sans-serif;font-weight:600;font-size:17px;display:flex;justify-content:space-between;align-items:center}
   summary::-webkit-details-marker{display:none}
   summary::after{content:"⌄";font-size:20px;color:var(--cinza);transition:transform .2s}
   details[open] summary::after{transform:rotate(180deg)}
@@ -180,7 +184,7 @@
   .cta-card .pg{font-size:13px;margin-top:6px;opacity:.9}
   footer{background:#fff;border-top:1px solid var(--borda);text-align:center;font-size:13px;color:var(--cinza);padding:34px 18px 96px}
   footer img{width:90px;margin:0 auto 10px}
-  footer .nome{font-family:'Fredoka';font-weight:600;font-size:16px;color:#333;margin-bottom:4px}
+  footer .nome{font-family:'Fredoka',system-ui,sans-serif;font-weight:600;font-size:16px;color:#333;margin-bottom:4px}
   footer .links{margin-top:14px;display:flex;justify-content:center;gap:20px}
   footer .links a{color:var(--cinza)}
 
@@ -222,11 +226,11 @@
 <!-- HERO -->
 <header class="hero">
   <div class="wrap">
-    <div class="ph logo" data-label="img/logo.webp"><img src="img/logo.webp" alt="Pequeno Leitor"></div>
+    <div class="ph logo" data-label="img/logo.webp"><img src="img/logo.webp" alt="Pequeno Leitor" width="280" height="279" decoding="async"></div>
     <div class="selo-top"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 3v4M17 5h4"/></svg> Método aprovado por +2.000 famílias</div>
     <h1>Seu filho lendo com <span class="marca">fluência</span> em poucas semanas</h1>
     <p class="sub"><b class="destaque-azul">500 textinhos de leitura</b>, do mais fácil ao mais difícil, para crianças <b>a partir de 4 anos</b>, e também para as maiores que ainda travam na leitura, aprenderem a ler com apenas 10 minutinhos por dia. Sem brigas. Sem pressão.</p>
-    <div class="ph hero-img" data-label="img/mockup-hero.jpg"><img src="img/mockup-hero.jpg" alt="500 Textinhos de Leitura"></div>
+    <div class="ph hero-img" data-label="img/mockup-hero.webp"><img src="img/mockup-hero.webp" alt="500 Textinhos de Leitura" width="800" height="800" fetchpriority="high" decoding="async"></div>
     <div class="avaliacao"><span class="estrelas">★★★★★</span><span><b>4,8/5</b> com base em 350 avaliações</span></div>
   </div>
 </header>
@@ -255,10 +259,10 @@
     <h3 style="margin-top:34px;font-size:26px">Veja alguns dos textinhos</h3>
     <div class="carrossel">
       <div class="slides" id="slides">
-        <div class="ph" data-label="img/atividade-1.jpg"><img src="img/atividade-1.jpg" alt="Exemplo de atividade"></div>
-        <div class="ph" data-label="img/atividade-2.jpg"><img src="img/atividade-2.jpg" alt="Exemplo de atividade"></div>
-        <div class="ph" data-label="img/atividade-3.jpg"><img src="img/atividade-3.jpg" alt="Exemplo de atividade"></div>
-        <div class="ph" data-label="img/atividade-4.jpg"><img src="img/atividade-4.jpg" alt="Exemplo de atividade"></div>
+        <div class="ph" data-label="img/atividade-1.webp"><img src="img/atividade-1.webp" alt="Exemplo de atividade" width="756" height="1017" loading="lazy" decoding="async"></div>
+        <div class="ph" data-label="img/atividade-2.webp"><img src="img/atividade-2.webp" alt="Exemplo de atividade" width="753" height="1013" loading="lazy" decoding="async"></div>
+        <div class="ph" data-label="img/atividade-3.webp"><img src="img/atividade-3.webp" alt="Exemplo de atividade" width="750" height="1012" loading="lazy" decoding="async"></div>
+        <div class="ph" data-label="img/atividade-4.webp"><img src="img/atividade-4.webp" alt="Exemplo de atividade" width="761" height="1015" loading="lazy" decoding="async"></div>
       </div>
       <button class="seta esq" aria-label="Anterior" onclick="mover(-1)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d='M19 12H5M12 19l-7-7 7-7'/></svg></button>
       <button class="seta dir" aria-label="Próxima" onclick="mover(1)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d='M5 12h14M12 5l7 7-7 7'/></svg></button>
@@ -278,12 +282,12 @@
     <span class="tag verde">O que você recebe</span>
     <h2>🎁 No pacote prêmio, você ainda leva 6 cadernos de atividades para complementar os textinhos! 📚</h2>
     <div class="grid2">
-      <div class="bonus"><span class="selo">BÔNUS</span><div class="ph" data-label="img/bonus-1.jpg"><img src="img/bonus-1.jpg" alt="Bônus Pré-silábico"></div><h3>Pré-silábico</h3><p>Percepção visual, coordenação e discriminação auditiva.</p><div class="preco">De <s>R$ 29,90</s> <b>GRÁTIS</b></div></div>
-      <div class="bonus"><span class="selo">BÔNUS</span><div class="ph" data-label="img/bonus-2.jpg"><img src="img/bonus-2.jpg" alt="Bônus Silábico Alfabético"></div><h3>Silábico Alfabético</h3><p>Correspondência entre fonemas e grafemas.</p><div class="preco">De <s>R$ 29,90</s> <b>GRÁTIS</b></div></div>
-      <div class="bonus"><span class="selo">BÔNUS</span><div class="ph" data-label="img/bonus-3.jpg"><img src="img/bonus-3.jpg" alt="Bônus Alfabético"></div><h3>Alfabético</h3><p>Compreensão plena e escrita convencional.</p><div class="preco">De <s>R$ 29,90</s> <b>GRÁTIS</b></div></div>
-      <div class="bonus"><span class="selo">BÔNUS</span><div class="ph" data-label="img/bonus-4.jpg"><img src="img/bonus-4.jpg" alt="Bônus Sílabas sem valor sonoro"></div><h3>Sílabas sem valor sonoro</h3><p>Análise fonológica avançada.</p><div class="preco">De <s>R$ 19,90</s> <b>GRÁTIS</b></div></div>
-      <div class="bonus"><span class="selo">BÔNUS</span><div class="ph" data-label="img/bonus-5.jpg"><img src="img/bonus-5.jpg" alt="Bônus Sílabas com valor sonoro"></div><h3>Sílabas com valor sonoro</h3><p>Fonema–grafema na construção da escrita.</p><div class="preco">De <s>R$ 19,90</s> <b>GRÁTIS</b></div></div>
-      <div class="bonus"><span class="selo">BÔNUS</span><div class="ph" data-label="img/bonus-6.jpg"><img src="img/bonus-6.jpg" alt="Bônus Sílabas Complexas"></div><h3>Sílabas Complexas</h3><p>Combinações como bl, br, cl, cr, dr, fl, fr, gl, gr, pl, pr e tr.</p><div class="preco">De <s>R$ 29,90</s> <b>GRÁTIS</b></div></div>
+      <div class="bonus"><span class="selo">BÔNUS</span><div class="ph" data-label="img/bonus-1.webp"><img src="img/bonus-1.webp" alt="Bônus Pré-silábico" width="392" height="322" loading="lazy" decoding="async"></div><h3>Pré-silábico</h3><p>Percepção visual, coordenação e discriminação auditiva.</p><div class="preco">De <s>R$ 29,90</s> <b>GRÁTIS</b></div></div>
+      <div class="bonus"><span class="selo">BÔNUS</span><div class="ph" data-label="img/bonus-2.webp"><img src="img/bonus-2.webp" alt="Bônus Silábico Alfabético" width="392" height="316" loading="lazy" decoding="async"></div><h3>Silábico Alfabético</h3><p>Correspondência entre fonemas e grafemas.</p><div class="preco">De <s>R$ 29,90</s> <b>GRÁTIS</b></div></div>
+      <div class="bonus"><span class="selo">BÔNUS</span><div class="ph" data-label="img/bonus-3.webp"><img src="img/bonus-3.webp" alt="Bônus Alfabético" width="392" height="316" loading="lazy" decoding="async"></div><h3>Alfabético</h3><p>Compreensão plena e escrita convencional.</p><div class="preco">De <s>R$ 29,90</s> <b>GRÁTIS</b></div></div>
+      <div class="bonus"><span class="selo">BÔNUS</span><div class="ph" data-label="img/bonus-4.webp"><img src="img/bonus-4.webp" alt="Bônus Sílabas sem valor sonoro" width="392" height="316" loading="lazy" decoding="async"></div><h3>Sílabas sem valor sonoro</h3><p>Análise fonológica avançada.</p><div class="preco">De <s>R$ 19,90</s> <b>GRÁTIS</b></div></div>
+      <div class="bonus"><span class="selo">BÔNUS</span><div class="ph" data-label="img/bonus-5.webp"><img src="img/bonus-5.webp" alt="Bônus Sílabas com valor sonoro" width="392" height="316" loading="lazy" decoding="async"></div><h3>Sílabas com valor sonoro</h3><p>Fonema–grafema na construção da escrita.</p><div class="preco">De <s>R$ 19,90</s> <b>GRÁTIS</b></div></div>
+      <div class="bonus"><span class="selo">BÔNUS</span><div class="ph" data-label="img/bonus-6.webp"><img src="img/bonus-6.webp" alt="Bônus Sílabas Complexas" width="392" height="316" loading="lazy" decoding="async"></div><h3>Sílabas Complexas</h3><p>Combinações como bl, br, cl, cr, dr, fl, fr, gl, gr, pl, pr e tr.</p><div class="preco">De <s>R$ 29,90</s> <b>GRÁTIS</b></div></div>
     </div>
     <div class="total">Total em bônus: <s style="color:#999">De R$ 159,40</s><div class="gratis">Por R$ 0,00 para você</div></div>
   </div>
@@ -327,10 +331,10 @@
     <p class="sub">Veja as mensagens de mães e professoras que estão usando os textinhos em casa e na sala de aula.</p>
     <p class="arraste">Arraste para o lado 👉</p>
     <div class="depos" id="depos">
-      <div class="ph" data-label="img/depoimento-1.jpg"><img src="img/depoimento-1.jpg" alt="Depoimento"></div>
-      <div class="ph" data-label="img/depoimento-2.jpg"><img src="img/depoimento-2.jpg" alt="Depoimento"></div>
-      <div class="ph" data-label="img/depoimento-3.jpg"><img src="img/depoimento-3.jpg" alt="Depoimento"></div>
-      <div class="ph" data-label="img/depoimento-4.jpg"><img src="img/depoimento-4.jpg" alt="Depoimento"></div>
+      <div class="ph" data-label="img/depoimento-1.webp"><img src="img/depoimento-1.webp" alt="Depoimento" width="264" height="485" loading="lazy" decoding="async"></div>
+      <div class="ph" data-label="img/depoimento-2.webp"><img src="img/depoimento-2.webp" alt="Depoimento" width="254" height="486" loading="lazy" decoding="async"></div>
+      <div class="ph" data-label="img/depoimento-3.webp"><img src="img/depoimento-3.webp" alt="Depoimento" width="224" height="486" loading="lazy" decoding="async"></div>
+      <div class="ph" data-label="img/depoimento-4.webp"><img src="img/depoimento-4.webp" alt="Depoimento" width="263" height="484" loading="lazy" decoding="async"></div>
     </div>
     <div class="pontos depo-p" id="depo-pontos"></div>
   </div>
@@ -348,7 +352,7 @@
       <span class="rot pill">Oferta básica</span>
       <h3>500 Textinhos de Leitura</h3>
       <div class="estrelas">★★★★★ <span class="nota">4,8/5 — 350 avaliações</span></div>
-      <div class="ph" data-label="img/mockup-kit.jpg "><img src="img/mockup-kit.jpg" alt="500 Textinhos de Leitura"></div>
+      <div class="ph" data-label="img/mockup-kit.webp "><img src="img/mockup-kit.webp" alt="500 Textinhos de Leitura" width="800" height="800" loading="lazy" decoding="async"></div>
       <ul class="lista">
         <li>500 textinhos de leitura ilustrados</li>
         <li>Do mais fácil (sílabas) ao mais difícil (texto corrido)</li>
@@ -375,7 +379,7 @@
       <span class="mais">⭐ MAIS ESCOLHIDO</span>
       <span class="rot">Pacote prêmio</span>
       <h3>500 Textinhos + 6 Cadernos Bônus</h3>
-      <div class="ph" data-label="img/mockup-premio.jpg "><img src="img/mockup-premio.jpg" alt="500 Textinhos de Leitura + 6 bônus"></div>
+      <div class="ph" data-label="img/mockup-premio.webp "><img src="img/mockup-premio.webp" alt="500 Textinhos de Leitura + 6 bônus" width="800" height="800" loading="lazy" decoding="async"></div>
       <div class="estrelas">★★★★★ <span class="nota">4,8/5 — 350 avaliações</span></div>
       <ul class="lista">
         <li>Os 500 textinhos de leitura</li>
@@ -402,7 +406,7 @@
 <!-- GARANTIA -->
 <section>
   <div class="wrap center">
-    <img src="img/selo-garantia.webp" alt="Garantia de 30 dias" style="width:170px;margin:0 auto 22px">
+    <img src="img/selo-garantia.webp" alt="Garantia de 30 dias" style="width:170px;margin:0 auto 22px" width="340" height="340" loading="lazy" decoding="async">
     <h2>O único risco é deixar de conhecer um material que pode ajudar seu pequeno! 💚</h2>
     <p class="sub">Você tem <b>30 dias</b> para explorar todas as atividades com tranquilidade. Se achar que os textinhos não são pra você, basta pedir seu reembolso por e-mail.</p>
     <p style="margin-top:14px;font-weight:800">Seu dinheiro de volta, sem burocracia.</p>
@@ -442,7 +446,7 @@
 </section>
 
 <footer>
-  <img src="img/logo.webp" alt="Pequeno Leitor">
+  <img src="img/logo.webp" alt="Pequeno Leitor" width="280" height="279" loading="lazy" decoding="async">
   <p class="nome">500 Textinhos de Leitura</p>
   <p>© 2026 Pequeno Leitor · Todos os direitos reservados</p>
   <div class="links"><a href="#">Política de Privacidade</a><a href="#">Termos de Uso</a></div>
